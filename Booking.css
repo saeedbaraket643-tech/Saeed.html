@@ -1,0 +1,84 @@
+body{
+    margin: 0;
+    font-family: Arial;
+    background-color: rgb(1, 1, 17);
+    color: azure;
+}
+header{
+    background-color: black;
+    padding: 20px 40px;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+header h1{
+    margin:0;
+}
+nav a{
+    color: azure;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 15px;
+}
+.div1{
+    background-color:black;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 10px;
+
+}
+h2{
+    color:aqua;
+    margin-bottom: 20px;
+}
+.div2{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.div3{
+    flex:1 1 45%;
+}
+label{
+    display: block;
+    margin: 10px 5px;
+
+}
+input,select,textarea{
+    width: 80%;
+    padding: 10px;
+    border-radius: 5px;
+    border:none;
+    background-color:rgb(36, 31, 31);
+    color:white;
+}
+fieldset{
+    margin-top: 20px;
+    padding: 10px;
+    border: 1px solid;
+}
+legend{
+    padding: 0 10px;
+    color:white;
+}
+textarea{
+    height: 70px;
+}
+.button{
+    margin-top: 20px;
+}
+button{
+    padding: 10px 15px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: aqua;
+    color: white;
+}
+footer{
+    text-align: start;
+    padding: 20px;
+    font-size: 10px;
+    color:azure ;
+}

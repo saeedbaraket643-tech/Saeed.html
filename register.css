@@ -1,0 +1,60 @@
+
+body{
+ background-color: rgb(29, 16, 41);
+ color:azure;
+ height: 100vh;
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.head h1{
+    font-size: 20px;
+}
+ nav a {
+    color: azure;
+    margin-left: 20px;
+    text-decoration: none;
+}
+.div1{
+    max-width:400px;
+    background-color: black;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius:10px;
+}
+.div1 h2{
+    margin-bottom: 20px;
+}
+form label{
+    display: block;
+    margin: 10px 5px;
+}
+form input{
+    width: 100%;
+    padding: 10px; 
+    border: 1px solid;
+    background-color: black;
+    color: azure;
+    border-radius: 5px;
+}
+button{
+    width: 100%;
+    padding:10px;
+    background-color: aqua;
+    border: none;
+    color: azure;
+    margin-top: 15px;
+    border-radius:5px;
+}
+p{
+    margin-top: 10px;
+    font-size: 15px;
+}
+p a{
+    color: blue;
+    text-decoration: none;
+}
